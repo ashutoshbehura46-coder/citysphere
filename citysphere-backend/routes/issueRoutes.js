@@ -189,8 +189,11 @@ router.get("/", async (req, res) => {
             issues: result.rows
         });
 
-    } catch (error) {
-        console.error("Get issues error:", error.message);
+    }
+    catch (error) {
+        console.error("Get issues error details:", error);
+        console.error("Error message:", error?.message);
+        console.error("Error stack:", error?.stack);
 
         res.status(500).json({
             success: false,
@@ -198,6 +201,7 @@ router.get("/", async (req, res) => {
         });
     }
 });
+
 
 
 
