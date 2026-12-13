@@ -1,0 +1,8 @@
+{
+  "name": "CitySphere",
+  "description": "Citizen-first integrated smart city coordination platform prototype for civic issue reporting, mapping, and municipal resolution tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

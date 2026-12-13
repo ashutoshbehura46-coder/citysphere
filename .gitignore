@@ -1,0 +1,28 @@
+# Node.js
+node_modules/
+
+# Build output
+dist/
+build/
+coverage/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Logs and temporary files
+*.log
+.DS_Store
+
+# Local database backups
+*.dump
+
+# Deployment folders
+.vercel/
